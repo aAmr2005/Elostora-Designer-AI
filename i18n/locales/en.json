@@ -1,0 +1,68 @@
+{
+  "header": {
+    "title": "Elostora Designer AI",
+    "subtitle": "Your AI-powered image studio. Generate stunning new visuals or edit your photos with simple text prompts."
+  },
+  "modeSelector": {
+    "generate": "Generate Image",
+    "edit": "Edit Image"
+  },
+  "imageGenerator": {
+    "promptLabel": "Enter your creative prompt",
+    "promptPlaceholder": "e.g., A majestic lion wearing a crown, cinematic lighting",
+    "inspiration": "Need inspiration? Try one of these:",
+    "suggestions": [
+      "A majestic lion wearing a crown, cinematic lighting",
+      "A futuristic cyberpunk city skyline at night, glowing neon signs",
+      "An enchanted forest with glowing mushrooms and mystical creatures",
+      "A tranquil watercolor portrait of a woman reading a book",
+      "A steampunk-inspired robot exploring a desert planet",
+      "An epic fantasy landscape with floating islands and waterfalls"
+    ],
+    "generateButton": "Generate Image",
+    "generatingButton": "Generating...",
+    "downloadButton": "Download Image",
+    "downloadAriaLabel": "Download generated image",
+    "resultPlaceholder": "Your generated image will appear here.",
+    "loadingMessage": "Conjuring your vision...",
+    "errorPrompt": "Please enter a prompt to generate an image."
+  },
+  "imageEditor": {
+    "uploadTitle": "1. Upload & Adjust Image",
+    "resultTitle": "2. View Result",
+    "promptTitle": "3. Describe your edits",
+    "uploadPlaceholder": "Click to upload",
+    "uploadFormats": "PNG, JPG, WEBP",
+    "brightness": "Brightness",
+    "contrast": "Contrast",
+    "resetAdjustments": "Reset Adjustments",
+    "promptPlaceholder": "e.g., Add a futuristic city in the background",
+    "applyButton": "Apply Edits",
+    "applyingButton": "Editing...",
+    "downloadButton": "Download",
+    "downloadAriaLabel": "Download edited image",
+    "resultPlaceholder": "Your edited image will appear here.",
+    "loadingMessage": "Applying edits...",
+    "exportFormatLabel": "Export Format",
+    "errorUpload": "Please upload an image to edit.",
+    "errorPrompt": "Please enter an editing instruction.",
+    "errorDownloadProcess": "Could not process image for download.",
+    "errorDownloadLoad": "Failed to load image for download."
+  },
+  "footer": {
+    "createdBy": "Created by Amr Elostora.",
+    "aiNotice": "All generated content is AI-produced."
+  },
+  "themeToggle": {
+    "switchToDark": "Switch to dark mode",
+    "switchToLight": "Switch to light mode"
+  },
+  "common": {
+    "error": "An unknown error occurred. Please try again.",
+    "errorApiKey": "The API key is invalid. Please check your configuration.",
+    "errorQuota": "You have exceeded your API quota. Please check your account or try again later.",
+    "errorSafety": "Your prompt was blocked due to safety settings. Please try a different prompt.",
+    "errorNoImage": "The model did not generate an image for this prompt. Try rephrasing it.",
+    "errorNoContent": "The model did not return any content. Please check your inputs."
+  }
+}
